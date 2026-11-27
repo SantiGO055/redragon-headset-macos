@@ -1,12 +1,14 @@
 # redragon-headset-macos
 
-**SidetoneBar**: app mínima para la barra de menú de macOS que activa el **monitoreo del micrófono por hardware** (sidetone) en auriculares **Redragon** con placa de sonido USB **C-Media** (`0d8c:0012`, "C-Media Electronics Inc. USB Audio Device").
+**SidetoneBar**: app mínima para la barra de menú de macOS que activa el **monitoreo del micrófono por hardware** (sidetone) en auriculares **Redragon Zeus H510** con placa de sonido USB **C-Media** (`0d8c:0012`, "C-Media Electronics Inc. USB Audio Device").
 
 ## Por qué existe
 
 Redragon no tiene software oficial para macOS. En Windows y Linux se puede activar el retorno del micrófono, que permite escucharte a vos mismo en los auriculares sin latencia, pero en macOS no había forma de hacerlo. Por eso hice esta app chiquita.
 
 > Proyecto personal, no oficial, sin relación con Redragon ni C-Media.
+
+> **Compatibilidad:** desarrollada y probada solo con los auriculares **Redragon Zeus H510**. No se probó con otros modelos. Otros auriculares Redragon con la misma placa C-Media (`0d8c:0012`) podrían funcionar, pero no está garantizado.
 
 ## Qué hace
 
