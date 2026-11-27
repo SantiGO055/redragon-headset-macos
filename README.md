@@ -1,6 +1,6 @@
-# SidetoneBar
+# redragon-headset-macos
 
-App mínima para la barra de menú de macOS que activa el **monitoreo del micrófono por hardware** (sidetone) en auriculares **Redragon** con placa de sonido USB **C-Media** (`0d8c:0012`, "C-Media Electronics Inc. USB Audio Device").
+**SidetoneBar**: app mínima para la barra de menú de macOS que activa el **monitoreo del micrófono por hardware** (sidetone) en auriculares **Redragon** con placa de sonido USB **C-Media** (`0d8c:0012`, "C-Media Electronics Inc. USB Audio Device").
 
 ## Por qué existe
 
