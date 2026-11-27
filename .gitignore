@@ -2,3 +2,4 @@ build/
 SidetoneBar.app/
 *.zip
 .DS_Store
+*.dmg

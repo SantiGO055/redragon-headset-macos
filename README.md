@@ -43,23 +43,33 @@ IT 2 (Mic) ─► FU 13 (retorno) ─┘
 IT 2 (Mic) ─► FU 10 (captura + AGC) ─► USB
 ```
 
+## Instalar
+
+1. Descargá `SidetoneBar-1.0.dmg` de [Releases](https://github.com/SantiGO055/redragon-headset-macos/releases/latest).
+2. Abrilo y arrastrá **SidetoneBar** a **Applications**.
+3. La primera vez abrila con clic derecho → **Abrir** (ver abajo por qué).
+4. Aparece un 🎙️ en la barra de menú. Ahí prendés el monitoreo y ajustás el volumen.
+
+Requiere Mac con Apple Silicon y macOS 14 o superior.
+
 ## Compilar
 
 Requiere macOS 14 o superior y las Command Line Tools (`xcode-select --install`).
 
 ```sh
-./build.sh
+./build.sh        # genera SidetoneBar.app
+./dmg.sh          # genera SidetoneBar-<versión>.dmg
 open SidetoneBar.app
 ```
 
 Para que abra sola al iniciar sesión, agregala en **Configuración del Sistema → General → Ítems de inicio**.
 
-## Usar el .app descargado de Releases
+## Primera apertura (Gatekeeper)
 
 La app tiene firma ad-hoc y no está notarizada, así que la primera vez macOS la bloquea. Abrila con clic derecho → **Abrir**, o:
 
 ```sh
-xattr -dr com.apple.quarantine SidetoneBar.app
+xattr -dr com.apple.quarantine /Applications/SidetoneBar.app
 ```
 
 ## Otras placas
